@@ -51,3 +51,6 @@ Keep `widget.css` beside the page and edit `kb.js`. Add `?demo` to the address t
 A reduced demonstration of the approach in a MyWebgenix support product; its engine, prompts and design are not included. Developed with AI assistance (Claude Code). Requirements, review and testing were directed by Dimitris Panagos. No third-party code is included. All data is invented.
 
 All rights reserved. See [LICENSE](LICENSE).
+
+## Contact
+Questions about this sample, or a similar small task: mywebgenix@gmail.com
